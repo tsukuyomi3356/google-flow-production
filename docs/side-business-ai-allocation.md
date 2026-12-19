@@ -18,8 +18,8 @@
 | KDPぬりえ市場・競合調査 | Gemini | ChatGPT |
 | KDPぬりえ構成・企画 | ChatGPT | Gemini |
 | KDPぬりえ画像生成 | Google Flow | ChatGPT |
-| KDP本文・PDF制作 | ChatGPT + Python | Canva |
-| KDP表紙 | Google Flow + Canva | ChatGPT |
+| KDP本文・PDF制作・Canvaページ配置 | ChatGPT + Python（配置担当） | Canva |
+| KDP表紙 | Google Flow（素材）+ ChatGPT（Canva配置・編集） | Gemini（連携の検証のみ） |
 | KDP出版情報・SEO | Gemini | ChatGPT |
 | 旅行ブログ候補調査 | Gemini | ChatGPT |
 | 旅行ブログ本文・記事制作 | ChatGPT Instant | Gemini |
@@ -43,7 +43,7 @@
 5. 登録スクリプトでLINE Creators Marketへ登録（最終確認は人間）
 6. ChatGPTで実績を評価
 ## Google Flow と Canva
-公式の直接同期は未確認。Flowで画像をダウンロードしCanvaにアップロードする運用を基本とする。後から直すタイトル・著者名などはCanvaの編集可能テキストで作成する。スタンプ文字をFlowで生成する場合は可読性・誤字をチェック。
+Flow→Canvaの公式直接同期は未確認。Canvaへの画像配置・ページレイアウトは原則ChatGPTが担当し、ユーザーによる手動配置を前提にしない。Flowで画像をダウンロードし、ChatGPT経由でCanvaに配置する方法を優先する。GeminiはCanva公式AI Connector（GeminiのConnectorsでCanvaを追加、@Canva）に対応するため、代替手段として試験可能。ただし既存デザインへの大量画像配置・厳密なページ順序・座標調整が可能かは未検証。後から直すタイトル・著者名などはCanvaの編集可能テキストで作成する。スタンプ文字をFlowで生成する場合は可読性・誤字をチェック。
 ## 段階的移行
 - 今：市場調査・競合調査をGemini、画像生成をFlowへ
 - 継続：ChatGPTで副業管理、ブログ、Python処理
